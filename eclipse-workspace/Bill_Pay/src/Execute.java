@@ -5,7 +5,7 @@ public class Execute {
 
 		//GUI gui = new GUI();
 		
-		GUI.billPayGUI();
+		GUI.createAndShowGUI();
 		
 	}
 
